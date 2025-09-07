@@ -49,7 +49,7 @@ export const HomePage: React.FC = () => {
     {
       id: 'ecg',
       title: 'ECG Test',
-      description: 'Electrocardiogram testing for heart health monitoring. Painless procedure perfect for elderly and immobile patients.',
+      description: 'A 12-Channel ECG(Electrocardiogram) with a Cardiologist testing for heart health monitoring. Painless procedure perfect for elderly and immobile patients.',
       image: 'https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/ecg-test-image-1.jpg', /* EDITABLE: ECG service image */
       icon: Heart,
       link: '/ecg', /* EDITABLE: ECG page link */
@@ -58,7 +58,7 @@ export const HomePage: React.FC = () => {
     {
       id: 'xray',
       title: 'X-Ray Services',
-      description: 'Portable digital X-Ray imaging for chest, bone, and joint examinations. Low-radiation safety standards.',
+      description: 'Advanced digital X-ray with a Radiologist imaging for chest, bone, and joint examinations. Low-radiation safety standards.',
       image: 'https://images.pexels.com/photos/4225922/pexels-photo-4225922.jpeg', /* EDITABLE: X-Ray service image */
       icon: Zap,
       link: '/xray', /* EDITABLE: X-Ray page link */
@@ -95,7 +95,7 @@ export const HomePage: React.FC = () => {
         backgroundImage="https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/herosection-3-3.jpg" /* EDITABLE: Hero background image */
       />
 
-      {/* NEW: Why ABG Testing Section - Information about ABG testing */}
+      {/* NEW: Why X-Ray Testing Section - Information about X-Ray testing */}
       <section className="py-16 sm:py-20 bg-qpath-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fade-up">
@@ -117,7 +117,8 @@ export const HomePage: React.FC = () => {
                 transition={{ duration: 0.6 }}
               >
                 <p className="text-lg sm:text-xl text-gray-600 mb-6 leading-relaxed">
-                  An X-ray is fundamental for diagnosing issues within the chest and skeletal system. For patients with fractures, severe respiratory distress, or mobility limitations, traveling to a radiology center is not just difficult—it can be painful and risky, potentially worsening their condition. Our portable, low-radiation digital X-ray service solves this problem by providing high-quality imaging for chest infections like pneumonia, bone fractures, and post-operative evaluations in the comfort and safety of your own home. This ensures you get the necessary diagnostics without compromising your recovery.
+                  {/* EDITABLE: Underlined Text - Adjust text or styling */}
+                  <span className="border-b-2 border-red-500 inline-block">A X-ray with a Radiologist</span> report at home means you receive a complete and trustworthy medical diagnosis without the stress of a hospital visit. Our service is the perfect solution for elderly patients, those recovering from surgery, or anyone with a painful injury, as we bring a certified technician and portable, hospital-grade equipment directly to your bedside. You can skip the long waits and crowded rooms, allowing you to rest comfortably while getting the fast, accurate answers you need from a medical expert to begin your recovery.
                 </p>
                 {/* EDITABLE: Button Container - Adjust flex, gap, or alignment for buttons */}
                 <div className="flex flex-row flex-wrap gap-4 sm:gap-6 justify-center">
@@ -141,7 +142,7 @@ export const HomePage: React.FC = () => {
                       href="tel:+918712197228" /* EDITABLE: Call phone number */
                       className="border-2 border-qpath-green text-qpath-green px-4 sm:px-6 py-3 rounded-lg font-semibold text-sm sm:text-lg hover:bg-qpath-green hover:text-white transition-all duration-300 inline-block"
                     >
-                      Call: +91 87121 97228
+                      Contact: +91 8712197228
                     </a>
                   </motion.div>
                 </div>
@@ -153,8 +154,8 @@ export const HomePage: React.FC = () => {
                 transition={{ duration: 0.6 }}
               >
                 <OptimizedImage
-                  src="https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/doctor-with-patient-s-x-ray-film%20(1).jpg" /* EDITABLE: ABG section image */
-                  alt="ABG Testing"
+                  src="https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/doctor-with-patient-s-x-ray-film%20(1).jpg" /* EDITABLE: X-Ray section image */
+                  alt="X-Ray Testing"
                   className="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-2xl shadow-lg"
                   width={600}
                   height={400}
@@ -165,7 +166,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* NEW: Why X-Ray Testing Section - Information about X-Ray testing */}
+      {/* NEW: Why ECG Testing Section - Information about ECG testing */}
       <section className="py-16 sm:py-20 bg-qpath-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnimatedSection animation="fade-up">
@@ -187,8 +188,8 @@ export const HomePage: React.FC = () => {
                 transition={{ duration: 0.6 }}
               >
                 <OptimizedImage
-                  src="https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/doctor-typing-laptop%20(1).jpg" /* EDITABLE: X-Ray section image */
-                  alt="X-Ray Testing"
+                  src="https://raw.githubusercontent.com/uday-kiran-palepu/Website-Images/refs/heads/main/Abg-services%20-Images/doctor-typing-laptop%20(1).jpg" /* EDITABLE: ECG section image */
+                  alt="ECG Testing"
                   className="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-2xl shadow-lg"
                   width={600}
                   height={400}
@@ -201,7 +202,8 @@ export const HomePage: React.FC = () => {
                 transition={{ duration: 0.6 }}
               >
                 <p className="text-lg sm:text-xl text-gray-600 mb-6 leading-relaxed">
-                  An Electrocardiogram (ECG) is a vital test that records the heart's electrical activity. For elderly patients, individuals with chronic cardiac conditions, or those recovering from surgery, an at-home ECG is crucial. Sudden symptoms like chest pain, dizziness, or palpitations require immediate assessment. Our at-home service provides a rapid, 12-lead ECG without the strain of travel, enabling early detection of arrhythmias, potential heart attacks, and other cardiac issues. This immediate access to data allows your doctor to make faster, more informed decisions about your treatment and care.
+                  {/* EDITABLE: Underlined Text - Adjust text or styling */}
+                  <span className="border-b-2 border-red-500 inline-block">A 12-Channel ECG(Electrocardiogram) with a Cardiologist</span> report provides a fast and expert assessment of your heart's health right in the comfort of your own home. When symptoms like chest pain, dizziness, or palpitations occur, traveling to a clinic can be stressful and cause dangerous delays. Our at-home service is the ideal solution, especially for elderly patients and those with mobility issues, as we bring a certified technician with a hospital-standard ECG machine directly to you. This allows you to get a quick and accurate diagnosis from a heart specialist, providing crucial peace of mind and allowing your doctor to make timely decisions about your care.
                 </p>
                 {/* EDITABLE: Button Container - Adjust flex, gap, or alignment for buttons */}
                 <div className="flex flex-row flex-wrap gap-4 sm:gap-6 justify-center">
@@ -225,7 +227,7 @@ export const HomePage: React.FC = () => {
                       href="tel:+918712197228" /* EDITABLE: Call phone number */
                       className="border-2 border-qpath-green text-qpath-green px-4 sm:px-6 py-3 rounded-lg font-semibold text-sm sm:text-lg hover:bg-qpath-green hover:text-white transition-all duration-300 inline-block"
                     >
-                      Call: +91 87121 97228
+                      Contact: +91 8712197228
                     </a>
                   </motion.div>
                 </div>
@@ -234,7 +236,6 @@ export const HomePage: React.FC = () => {
           </AnimatedSection>
         </div>
       </section>
-
       {/* EDITABLE: Why Choose Us Section - Company benefits and trust signals */}
       <section className="py-16 sm:py-20 bg-qpath-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -598,7 +599,7 @@ export const HomePage: React.FC = () => {
                   href="tel:+918712197228" /* EDITABLE: Emergency phone link */
                   className="border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-white hover:text-qpath-green transition-all duration-300 font-semibold text-base sm:text-lg w-full sm:w-auto text-center"
                 >
-                  Call: +91 87121 97228 {/* EDITABLE: Display phone number */}
+                  Contact: +91 8712197228 {/* EDITABLE: Display phone number */}
                 </a>
               </motion.div>
             </motion.div>
