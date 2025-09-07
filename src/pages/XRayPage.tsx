@@ -236,7 +236,7 @@ export const XRayPage: React.FC = () => {
                     Common Conditions We Image
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    Our at-home X-ray with a Radiologist report service helps diagnose various conditions promptly, 
+                    Our <span className="border-b-2 border-red-500 inline-block">at-home X-ray with a Radiologist test</span> service helps diagnose various conditions promptly, 
                     enabling faster treatment and recovery.
                   </p>
                   <div className="space-y-3">

@@ -231,7 +231,7 @@ export const ECGPage: React.FC = () => {
                     Who Needs ECG Testing?
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    ECG(Electrocardiogram) with a Cardiologist testing is essential for patients with heart-related conditions or those requiring cardiac monitoring.
+                    <span className="border-b-2 border-red-500 inline-block">ECG(Electrocardiogram) with a Cardiologist testing</span> is essential for patients with heart-related conditions or those requiring cardiac monitoring.
                   </p>
                   <div className="space-y-3">
                     {whoNeedsECG.map((condition, index) => (

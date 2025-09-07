@@ -93,7 +93,7 @@ export const ABGPage: React.FC = () => {
                     Understanding ABG Tests
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    An Arterial Blood Gas (ABG) test measures oxygen, carbon dioxide, and pH levels in your blood. 
+                    An <span className="border-b-2 border-red-500 inline-block">Arterial Blood Gas (ABG) testing</span> measures oxygen, carbon dioxide, and pH levels in your blood. 
                     This critical diagnostic tool helps assess lung function, kidney function, and overall metabolic status.
                   </p>
                   <div className="grid grid-cols-2 gap-4">
@@ -231,7 +231,7 @@ export const ABGPage: React.FC = () => {
                     Who Needs ABG Testing?
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    ABG testing is essential for patients with various medical conditions requiring 
+                    <span className="border-b-2 border-red-500 inline-block">Arterial Blood Gas (ABG) testing</span> is essential for patients with various medical conditions requiring 
                     precise monitoring of blood gases and acid-base balance.
                   </p>
                   <div className="space-y-3">
